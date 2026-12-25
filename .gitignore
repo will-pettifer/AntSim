@@ -4,3 +4,7 @@ out
 .idea
 .vs
 .vscode
+build-*
+cmake-build-*
+massif.out.*
+valgrind*.xml
